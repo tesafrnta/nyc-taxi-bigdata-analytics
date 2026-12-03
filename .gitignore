@@ -1,0 +1,15 @@
+# Virtual environment & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Raw & transformed Parquet (ukuran besar, melebihi batas file GitHub)
+data/raw/*.parquet
+output_agregasi/cleaned_trips/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
